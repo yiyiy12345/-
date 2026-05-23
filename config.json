@@ -1,0 +1,49 @@
+{
+  "_comment_optimization": "NSGA-II 优化参数",
+  "optimization": {
+    "population_size": 50,
+    "n_gen": 20,
+    "seed": 42,
+    "mutation_rate": 0.2,
+    "crossover_rate": 0.8,
+    "checkpoint_file": "checkpoint.pkl",
+    "resume": false
+  },
+  "_comment_variables": "设计变量范围与步长",
+  "variables": {
+    "span_min": 6.0,
+    "span_max": 12.0,
+    "span_step": 1,
+    "catenary_min": 10.0,
+    "catenary_max": 13.0,
+    "catenary_step": 0.1
+  },
+  "_comment_catenary_constraint": "约束: catenary_length >= span (程序内部检查)",
+  "_comment_geometry": "参考 3DM 模型路径（用于提取建筑配置参数：拱数、间距）。z_offsets 全零=同高度排列",
+  "geometry": {
+    "model_3dm": "C:\\Users\\Administrator\\Desktop\\building-opt\\object.3dm",
+    "arch_width": 3.0,
+    "z_offsets": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+  },
+  "_comment_simulation": "环境仿真参数",
+  "simulation": {
+    "epw_file": "C:\\Users\\Administrator\\Desktop\\building-opt\\weather.epw",
+    "north_angle": 45.0,
+    "wind_speed": 10.0,
+    "wind_direction_degrees": 0.0,
+    "wind_cd": 1.0
+  },
+  "_comment_output": "输出控制",
+  "output": {
+    "output_dir": "output",
+    "pareto_front_size": 25,
+    "export_csv": true,
+    "export_3dm": true
+  },
+  "_comment_daylight": "室内采光仿真参数",
+  "daylight": {
+    "reflectivity": 0.5,
+    "form_factor_adjacent": 0.15,
+    "inter_reflection_iterations": 5
+  }
+}

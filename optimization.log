@@ -1,0 +1,82 @@
+[2026-05-23 10:40:23] INFO     Loading configuration from: config.json
+[2026-05-23 10:40:23] INFO     Configuration loaded: pop=20, gen=20, span=[6.0-12.0], catenary=[10.0-13.0]
+[2026-05-23 10:40:23] INFO     Starting optimization (resume=False)...
+[2026-05-23 10:40:23] INFO     Optimization completed in 0.1 seconds
+[2026-05-23 10:40:23] INFO     Pareto solutions found: 20
+[2026-05-23 10:40:24] INFO     Results exported: output\optimization_results.csv
+[2026-05-23 10:40:24] INFO     Summary exported: output\optimization_summary.txt
+[2026-05-23 10:40:24] INFO     3DM files exported: 5
+[2026-05-23 10:45:40] INFO     Loading configuration from: config.json
+[2026-05-23 10:45:40] INFO     Configuration loaded: pop=20, gen=20, span=[6.0-12.0], catenary=[10.0-13.0]
+[2026-05-23 10:45:40] INFO     Starting optimization (resume=False)...
+[2026-05-23 10:45:40] INFO     Optimization completed in 0.1 seconds
+[2026-05-23 10:45:40] INFO     Pareto solutions found: 20
+[2026-05-23 10:45:41] INFO     Results exported: output\optimization_results.csv
+[2026-05-23 10:45:41] INFO     Summary exported: output\optimization_summary.txt
+[2026-05-23 10:45:41] INFO     3DM files exported: 5
+[2026-05-23 12:07:33] INFO     Loading configuration from: config.json
+[2026-05-23 12:07:33] INFO     Configuration loaded: pop=20, gen=20, span=[6.0-12.0], catenary=[10.0-13.0]
+[2026-05-23 12:07:33] INFO     Starting optimization (resume=False)...
+[2026-05-23 12:07:33] INFO     Optimization completed in 0.1 seconds
+[2026-05-23 12:07:33] INFO     Pareto solutions found: 20
+[2026-05-23 12:07:35] INFO     Results exported: output\optimization_results.csv
+[2026-05-23 12:07:35] INFO     Summary exported: output\optimization_summary.txt
+[2026-05-23 12:07:35] INFO     3DM files exported: 5
+[2026-05-23 12:07:36] INFO     Plots generated successfully
+[2026-05-23 13:03:43] INFO     Loading configuration from: C:\Users\Administrator\Desktop\building-opt\config.json
+[2026-05-23 13:03:43] INFO     Configuration loaded: pop=20, gen=20, span=[6.0-12.0], catenary=[10.0-13.0]
+[2026-05-23 13:03:43] INFO     Using MockEvaluator (no simulation)
+[2026-05-23 13:03:43] INFO     Starting optimization (resume=False)...
+[2026-05-23 13:03:43] INFO     Optimization completed in 0.1 seconds
+[2026-05-23 13:03:43] INFO     Pareto solutions found: 20
+[2026-05-23 13:03:44] INFO     Results exported: output\optimization_results.csv
+[2026-05-23 13:03:44] INFO     Summary exported: output\optimization_summary.txt
+[2026-05-23 13:03:44] INFO     3DM files exported: 5
+[2026-05-23 13:03:51] INFO     Loading configuration from: C:\Users\Administrator\Desktop\building-opt\config.json
+[2026-05-23 13:03:51] INFO     Configuration loaded: pop=20, gen=20, span=[6.0-12.0], catenary=[10.0-13.0]
+[2026-05-23 13:03:51] INFO     Using RealEvaluator (ladybug + wind simulation)
+[2026-05-23 13:03:51] INFO     Starting optimization (resume=False)...
+[2026-05-23 13:11:31] INFO     Optimization completed in 460.4 seconds
+[2026-05-23 13:11:31] INFO     Pareto solutions found: 20
+[2026-05-23 13:11:32] INFO     Results exported: output\optimization_results.csv
+[2026-05-23 13:11:32] INFO     Summary exported: output\optimization_summary.txt
+[2026-05-23 13:11:33] INFO     3DM files exported: 5
+[2026-05-23 13:18:33] INFO     Loading configuration from: C:\Users\Administrator\Desktop\building-opt\config.json
+[2026-05-23 13:18:33] INFO     Configuration loaded: pop=20, gen=20, span=[6.0-12.0], catenary=[10.0-13.0]
+[2026-05-23 13:18:33] INFO     Using RealEvaluator (ladybug + wind simulation)
+[2026-05-23 13:18:33] INFO     Starting optimization (resume=False)...
+[2026-05-23 13:28:55] INFO     Loading configuration from: C:\Users\Administrator\Desktop\building-opt\config.json
+[2026-05-23 13:28:55] INFO     Configuration loaded: pop=20, gen=20, span=[6.0-12.0], catenary=[10.0-13.0]
+[2026-05-23 13:28:55] INFO     Using RealEvaluator (ladybug + wind simulation)
+[2026-05-23 13:28:55] INFO     Starting optimization (resume=True)...
+[2026-05-23 13:41:40] INFO     Optimization completed in 764.7 seconds
+[2026-05-23 13:41:40] INFO     Pareto solutions found: 20
+[2026-05-23 13:41:41] INFO     Results exported: output\optimization_results.csv
+[2026-05-23 13:41:41] INFO     Summary exported: output\optimization_summary.txt
+[2026-05-23 13:41:41] INFO     3DM files exported: 5
+[2026-05-23 13:58:51] INFO     Loading configuration from: C:\Users\Administrator\Desktop\building-opt\config.json
+[2026-05-23 13:58:51] INFO     Configuration loaded: pop=20, gen=20, span=[6.0-12.0], catenary=[10.0-13.0]
+[2026-05-23 13:58:51] INFO     Using RealEvaluator (ladybug + wind simulation)
+[2026-05-23 13:58:51] INFO     Starting optimization (resume=False)...
+[2026-05-23 14:15:05] INFO     Optimization completed in 974.1 seconds
+[2026-05-23 14:15:05] INFO     Pareto solutions found: 20
+[2026-05-23 14:16:07] INFO     Loading configuration from: C:\Users\Administrator\Desktop\building-opt\config.json
+[2026-05-23 14:16:07] INFO     Configuration loaded: pop=20, gen=20, span=[6.0-12.0], catenary=[10.0-13.0]
+[2026-05-23 14:16:07] INFO     Using RealEvaluator (ladybug + wind simulation)
+[2026-05-23 14:16:07] INFO     Starting optimization (resume=False)...
+[2026-05-23 14:32:21] INFO     Optimization completed in 974.1 seconds
+[2026-05-23 14:32:21] INFO     Pareto solutions found: 20
+[2026-05-23 15:37:35] INFO     Loading configuration from: config.json
+[2026-05-23 15:37:35] INFO     Configuration loaded: pop=30, gen=20, span=[6.0-12.0], catenary=[10.0-13.0]
+[2026-05-23 15:37:35] INFO     Using RealEvaluator (ladybug + wind simulation)
+[2026-05-23 15:37:35] INFO     Starting optimization (resume=False)...
+[2026-05-23 15:38:19] ERROR    Optimization failed: cannot pickle '_io.TextIOWrapper' object
+[2026-05-23 15:40:05] INFO     Loading configuration from: config.json
+[2026-05-23 15:40:05] INFO     Configuration loaded: pop=30, gen=20, span=[6.0-12.0], catenary=[10.0-13.0]
+[2026-05-23 15:40:05] INFO     Using RealEvaluator (ladybug + wind simulation)
+[2026-05-23 15:40:05] INFO     Starting optimization (resume=False)...
+[2026-05-23 16:00:12] INFO     Optimization completed in 1206.4 seconds
+[2026-05-23 16:00:12] INFO     Pareto solutions found: 30
+[2026-05-23 16:00:12] INFO     Results exported: output\optimization_results.csv
+[2026-05-23 16:00:12] INFO     Summary exported: output\optimization_summary.txt
+[2026-05-23 16:00:13] INFO     3DM files exported: 12

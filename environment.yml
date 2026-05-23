@@ -1,0 +1,18 @@
+name: building-opt
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10
+  - numpy>=1.24
+  - scipy>=1.14
+  - matplotlib>=3.7
+  - pip
+  - pip:
+    - pymoo>=0.6.1
+    - rhino3dm>=8.0
+    - compas>=2.15
+    - ladybug-core
+    - ladybug-radiance
+    - ladybug-geometry
+    - plotly>=5.14
